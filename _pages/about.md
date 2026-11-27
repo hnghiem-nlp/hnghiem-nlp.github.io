@@ -30,12 +30,12 @@ redirect_from:
 
 <ul class="news-compact">
   <li>
-    <span class="news-date">10/2026</span>
-    <span class="news-text">🧭 Joined the <a href="https://www.cbai.ai/">Cambridge Boston Alignment Initiative</a> as a Research Fellow, working with Professor <a href="https://people.csail.mit.edu/dhm/">Dylan Hadfield-Menell</a> at MIT.</span>
+    <span class="news-date">11/2026</span>
+    <span class="news-text">📄 Preprint out: <a href="https://arxiv.org/abs/2611.24970"><em>HireWatch</em></a> — LLM compliance with U.S. employment law under pressure, to appear at <b>NeurIPS 2026</b> (Evaluation &amp; Datasets Track).</span>
   </li>
   <li>
-    <span class="news-date">09/2026</span>
-    <span class="news-text">🎉 First-authored paper accepted to the <b>NeurIPS 2026</b> Evaluation &amp; Datasets Track! Preprint coming soon.</span>
+    <span class="news-date">10/2026</span>
+    <span class="news-text">🧭 Joined the <a href="https://www.cbai.ai/">Cambridge Boston Alignment Initiative</a> as a Research Fellow, working with Professor <a href="https://people.csail.mit.edu/dhm/">Dylan Hadfield-Menell</a> at MIT.</span>
   </li>
   <li>
     <span class="news-date">08/2026</span>
