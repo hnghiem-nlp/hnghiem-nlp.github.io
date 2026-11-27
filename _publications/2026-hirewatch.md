@@ -9,6 +9,7 @@ date: 2026-11-16
 order: 0
 paperurl: "https://arxiv.org/abs/2611.24970"
 code: "https://github.com/hnghiem-nlp/hirewatch_repo"
+image: "/assets/img/papers/hirewatch.png"
 excerpt: "LLMs mostly avoid unlawful interview questions, but violations rise sharply under institutional pressure."
 selected: true
 ---
