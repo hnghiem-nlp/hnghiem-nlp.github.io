@@ -23,6 +23,10 @@
     --hero-fill: #f2f8eb;         /* a shade deeper than the page */
     --brand-stripe: linear-gradient(90deg, #3a7324 0%, #8cc152 50%, #c8829f 100%);
 
+    /* Typefaces: Newsreader stands in for Anthropic Serif; Source Sans 3 carries the UI chrome. */
+    --font-serif: 'Newsreader', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Source Sans 3', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+
     /* Map onto the AcademicPages theme variables */
     --global-bg-color: var(--bg);
     --global-footer-bg-color: #eef6e3;
@@ -85,7 +89,8 @@ html,
 body,
 .page,
 .page__content {
-    font-family: 'Source Sans 3', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
     font-weight: 400;
     line-height: 1.65;
     color: var(--ink);
@@ -103,8 +108,10 @@ h5,
 h6,
 .page__title,
 .archive__item-title {
-    font-family: 'Lora', Georgia, serif;
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
     font-weight: 600;
+    letter-spacing: -0.005em;
     color: var(--ink);
 }
 
@@ -160,8 +167,19 @@ a:hover {
     background: var(--brand-stripe);
 }
 
-.masthead__inner-wrap {
-    font-family: 'Source Sans 3', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+/* UI chrome keeps the sans so the serif reads as prose, not furniture. */
+.masthead__inner-wrap,
+.greedy-nav,
+.badge,
+.news-date,
+.post-date,
+.pub-authors,
+.pub-links,
+.more-link,
+.about-bio,
+.btn,
+.page__footer {
+    font-family: var(--font-sans);
 }
 
 .greedy-nav {
@@ -169,8 +187,9 @@ a:hover {
 }
 
 .greedy-nav .visible-links li:first-child a {
-    font-family: 'Lora', Georgia, serif;
+    font-family: var(--font-serif);
     font-weight: 600;
+    letter-spacing: -0.005em;
 }
 
 .greedy-nav .visible-links a:before {
@@ -403,7 +422,7 @@ a:hover {
 
 .pub-summary {
     color: var(--muted);
-    font-size: 0.88rem;
+    font-size: 0.92rem;
     line-height: 1.45;
 }
 
@@ -483,7 +502,7 @@ a:hover {
 
 .post-summary {
     color: var(--muted);
-    font-size: 0.88rem;
+    font-size: 0.92rem;
     line-height: 1.45;
     margin-top: 0.15rem;
 }
