@@ -1,29 +1,17 @@
 ---
 permalink: /
 title: "Huy Nghiem"
-author_profile: false
+author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-<div class="about-header">
-  <div class="about-photo">
-    <img src="/images/profile.jpg" alt="Huy Nghiem">
-    <div class="about-bio">PhD Student in AI, NLP and Computational Sociology</div>
-    <div class="about-links">
-      <a href="mailto:nghiemh@umd.edu"><i class="fas fa-envelope"></i></a>
-      <a href="https://scholar.google.com/citations?user=dDDHNL0AAAAJ"><i class="ai ai-google-scholar"></i></a>
-      <a href="https://github.com/hnghiem-nlp"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/huy-tran-nghiem"><i class="fab fa-linkedin"></i></a>
-      <a href="https://bsky.app/profile/@hnghiem-ai.bsky.social"><i class="fab fa-bluesky"></i></a>
-    </div>
-  </div>
-  <div class="about-text">
-    <p>I am a PhD student in Computer Science at the University of Maryland, College Park, advised by Professor <a href="https://users.umiacs.umd.edu/~hal3/">Hal Daumé III</a>. My research focuses on <b>Safety, Robustness and Trustworthiness in AI</b>, and on applying NLP systems to social problems. I am currently a Research Fellow at the <a href="https://www.cbai.ai/">Cambridge Boston Alignment Initiative</a>, working on technical AI governance with Professor <a href="https://people.csail.mit.edu/dhm/">Dylan Hadfield-Menell</a> at MIT, and I was a <a href="https://www.matsprogram.org/">MATS</a> 9.0 &amp; 9.1 scholar with Dr. <a href="https://www.noamkolt.com/">Noam Kolt</a>, auditing how LLMs align with legal requirements. My recent and upcoming work investigates and strengthens the robustness of Large Language Models (LLMs) in tasks that require complex reasoning. Before UMD, I earned my Master's degree at the University of Southern California and conducted research in social media under <a href="https://fredzilla.github.io/">Dr. Fred Morstatter</a> and <a href="http://www.emilio.ferrara.name/">Dr. Emilio Ferrara</a>. I also worked at the <a href="https://datanetwork.org/">Children's Data Network</a> as a Data Scientist, investigating and enhancing public policy in the child welfare system.</p>
-    <p>In my free time, I enjoy casual hiking along scenic routes 🌲, exploring quaint towns ⛰️ and electrifying cities 🗽, sipping matcha 🍵 while reading manga or scientific articles...</p>
-    <p><em>If you are interested in collaborating in causal reasoning or using AI agents for social good, please feel free to reach out.</em></p>
-  </div>
+<div class="about-intro">
+  <p>I am a PhD student in Computer Science at the University of Maryland, College Park, advised by Professor <a href="https://users.umiacs.umd.edu/~hal3/">Hal Daumé III</a>. My research focuses on <b>Safety, Robustness and Trustworthiness in AI</b>, and on applying NLP systems to social problems. My recent and upcoming work investigates and strengthens the robustness of Large Language Models (LLMs) in tasks that require complex reasoning.</p>
+  <p>I am currently a Research Fellow at the <a href="https://www.cbai.ai/">Cambridge Boston Alignment Initiative</a>, working on technical AI governance with Professor <a href="https://people.csail.mit.edu/dhm/">Dylan Hadfield-Menell</a> at MIT, and I was a <a href="https://www.matsprogram.org/">MATS</a> 9.0 &amp; 9.1 scholar with Dr. <a href="https://www.noamkolt.com/">Noam Kolt</a>, auditing how LLMs align with legal requirements. Before UMD, I earned my Master's degree at the University of Southern California and conducted research in social media under <a href="https://fredzilla.github.io/">Dr. Fred Morstatter</a> and <a href="http://www.emilio.ferrara.name/">Dr. Emilio Ferrara</a>. I also worked at the <a href="https://datanetwork.org/">Children's Data Network</a> as a Data Scientist, investigating and enhancing public policy in the child welfare system.</p>
+  <p>In my free time, I enjoy casual hiking along scenic routes 🌲, exploring quaint towns ⛰️ and electrifying cities 🗽, sipping matcha 🍵 while reading manga or scientific articles...</p>
+  <p><em>If you are interested in collaborating in causal reasoning or using AI agents for social good, please feel free to reach out.</em></p>
 </div>
 
 ## News & Updates
