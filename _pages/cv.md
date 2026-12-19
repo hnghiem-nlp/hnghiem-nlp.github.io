@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV (PDF)](/files/Academic_CV_102026.pdf){: .btn .btn--primary}
+[Download CV (PDF)](/files/Academic_CV_122026.pdf){: .btn .btn--primary}
 
 Education
 ======
